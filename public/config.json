@@ -1,0 +1,14 @@
+{
+  "apiBaseUrl": "https://script.google.com/macros/s/AKfycbxLCFZS7nACSf_bKayVB4ipV3TZiUgS9gUDyP4lQJ3ecQ-NJmIEhChBUCFQePUJEhYkrg/exec",
+  "likeStorageKey": "event-video-grid_likes",
+  "likeStorageExpiryHours": 24,
+  "request": {
+    "listAction": "listVideos",
+    "likeAction": "incrementLike"
+  },
+  "ui": {
+    "eventTitle": "校園創意影像票選",
+    "eventSubtitle": "請為你喜歡的影片按讚支持！",
+    "brandColor": "#f97316"
+  }
+}
